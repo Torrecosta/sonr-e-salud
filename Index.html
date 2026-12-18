@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonríe Salud | Odontología Especializada - Nuevo Chimbote</title>
+    <meta name="description" content="Visítanos y descubre la sonrisa que siempre soñaste. Odontología Especializada en Nuevo Chimbote, Perú. Agenda tu cita por WhatsApp.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Plus Jakarta Sans, Pacifico & Dongle (Bold) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dongle:wght@400;700&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#002A54',
+                        brand: '#005B9F',
+                        'brand-dark': '#00467A',
+                        skysoft: '#A8D8F8',
+                        skylight: '#E6F4FD',
+                        cream: '#FFF5EE',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        script: ['"Pacifico"', 'cursive'],
+                        dongle: ['"Dongle"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -10px rgba(0, 42, 84, 0.12)',
+                        'card': '0 4px 20px -4px rgba(0, 42, 84, 0.08)',
+                        'btn': '0 8px 20px -6px rgba(0, 91, 159, 0.45)',
+                        'wa': '0 8px 24px -6px rgba(22, 163, 74, 0.5)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle animations and polish */
+        body {
+            background-color: #E6F4FD;
+            background-image:
+                radial-gradient(at 0% 0%, #FFF5EE 0px, transparent 50%),
+                radial-gradient(at 100% 0%, #A8D8F8 0px, transparent 45%),
+                radial-gradient(at 100% 100%, #E6F4FD 0px, transparent 50%),
+                radial-gradient(at 0% 100%, #FFF5EE 0px, transparent 50%);
+            background-attachment: fixed;
+            color: #002A54;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .smooth-card {
+            transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+        }
+        .smooth-card:hover {
+            transform: translateY(-2px);
+        }
+        .smooth-card:active {
+            transform: translateY(0) scale(0.985);
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-4px); }
+        }
+        .float-slow {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+
+        @keyframes pulseRing {
+            0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.45); }
+            70% { box-shadow: 0 0 0 12px rgba(34, 197, 94, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+        .pulse-wa {
+            animation: pulseRing 2.5s infinite;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col items-center justify-start py-0 sm:py-8 px-0 sm:px-4">
+
+    <!-- Main Mobile-First Container (Linktree / Mini-Website Card) -->
+    <main class="w-full max-w-[490px] bg-white sm:rounded-[32px] shadow-soft overflow-hidden border-0 sm:border sm:border-white/80 relative">
+
+        <!-- Decorative Top Banner Accent -->
+        <div class="relative bg-gradient-to-b from-cream via-skylight/60 to-white pt-9 pb-6 px-6 text-center overflow-hidden">
+            <!-- Pictogramas oficiales en las esquinas (mix-blend-multiply elimina el fondo blanco) -->
+            <!-- Esquina superior izquierda: Face_2.png -->
+            <img src="Face_2.png"
+                 alt=""
+                 aria-hidden="true"
+                 class="absolute -top-3 -left-3 w-28 h-28 object-contain -rotate-12 opacity-20 mix-blend-multiply pointer-events-none select-none border-0 outline-none">
+
+            <!-- Esquina superior derecha: Face_2.png -->
+            <img src="Face_2.png"
+                 alt=""
+                 aria-hidden="true"
+                 class="absolute -top-2 -right-4 w-28 h-28 object-contain rotate-12 opacity-20 mix-blend-multiply pointer-events-none select-none border-0 outline-none">
+
+            <!-- 1. HEADER / HERO SECTION -->
+            <header class="relative z-10 flex flex-col items-center">
+                <!-- Location Trust Badge -->
+                <div class="inline-flex items-center gap-1.5 bg-white/90 backdrop-blur-sm border border-skysoft/60 text-navy text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-sm mb-5">
+                    <svg class="w-3.5 h-3.5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.2A7 7 0 0 1 19 9.8C19 14.8 12 21 12 21z"/>
+                        <circle cx="12" cy="9.8" r="2.4" fill="currentColor" stroke="none"/>
+                    </svg>
+                    <span>Nuevo Chimbote, Perú</span>
+                </div>
+
+                <!-- Isotipo PNG en contenedor circular azul marino -->
+                <div class="w-24 h-24 rounded-full bg-navy flex items-center justify-center shadow-btn mb-3.5 float-slow border-4 border-white overflow-hidden">
+                    <img src="Isotipo.png" alt="Isotipo Sonríe Salud" class="w-18 h-18 object-contain">
+                </div>
+
+                <!-- Brand Name & Subtitle -->
+                <h1 class="font-dongle font-bold text-[58px] tracking-normal text-navy leading-[0.72] mt-1">
+                    sonríe <span class="text-brand">salud</span>
+                </h1>
+                <p class="mt-2 text-[11px] font-bold tracking-[0.22em] text-navy/70 uppercase">
+                    Odontología Especializada
+                </p>
+
+                <!-- Tagline with Script Accent -->
+                <p class="mt-4 text-[17px] leading-snug text-navy font-semibold max-w-[330px]">
+                    Visítanos y descubre la sonrisa que siempre
+                    <span class="font-script text-brand text-[26px] font-normal inline-block ml-1 -rotate-2">soñaste</span>
+                </p>
+            </header>
+        </div>
+
+        <!-- Content Wrapper -->
+        <div class="px-5 sm:px-6 pb-8 space-y-6">
+
+            <!-- 2. PRIMARY CALL-TO-ACTION (WHATSAPP + CALL) -->
+            <section class="space-y-3" aria-label="Contacto directo">
+                <!-- Primary WhatsApp Button -->
+                <a href="https://wa.me/51921950440?text=Hola%20Sonr%C3%ADe%20Salud%2C%20quisiera%20agendar%20una%20cita."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="smooth-card w-full flex items-center justify-between gap-3 bg-gradient-to-r from-brand to-[#0073C6] hover:from-brand-dark hover:to-brand text-white p-4 rounded-2xl shadow-btn">
+                    <div class="flex items-center gap-3.5">
+                        <span class="w-11 h-11 rounded-xl bg-white/18 flex items-center justify-center shrink-0">
+                            <!-- WhatsApp Icon -->
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.15 1.59 5.96L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 7c0 5.45-4.44 9.84-9.9 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+                            </svg>
+                        </span>
+                        <div class="text-left">
+                            <span class="block text-[15px] font-bold leading-tight">Agenda tu cita por WhatsApp</span>
+                            <span class="block text-xs text-skylight/90 font-medium mt-0.5">Respuesta rápida y personalizada</span>
+                        </div>
+                    </div>
+                    <svg class="w-5 h-5 text-white/80 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </a>
+
+                <!-- Quick Call Number Bar -->
+                <a href="tel:+51921950440"
+                   class="smooth-card w-full flex items-center justify-center gap-2.5 bg-skylight/70 hover:bg-skylight border border-skysoft/60 text-navy py-3 px-4 rounded-xl">
+                    <svg class="w-4 h-4 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span class="text-sm font-bold tracking-wide">921 950 440</span>
+                    <span class="text-xs font-medium text-navy/65">• Llamar ahora</span>
+                </a>
+            </section>
+
+            <!-- 3. QUICK ACTION BUTTONS (LINKTREE-STYLE) -->
+            <section class="space-y-2.5" aria-label="Enlaces rápidos">
+                <!-- Google Maps -->
+                <a href="https://maps.app.goo.gl/9z81eqFFbFohmVX77"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="smooth-card w-full flex items-center justify-between gap-3 bg-white hover:bg-skylight/40 border border-slate-200/90 hover:border-skysoft p-3.5 rounded-2xl shadow-card">
+                    <div class="flex items-center gap-3">
+                        <span class="w-10 h-10 rounded-xl bg-skylight text-brand flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.2A7 7 0 0 1 19 9.8C19 14.8 12 21 12 21z"/>
+                                <circle cx="12" cy="9.8" r="2.5"/>
+                            </svg>
+                        </span>
+                        <div class="text-left">
+                            <span class="block text-sm font-bold text-navy leading-tight">Cómo llegar (Google Maps)</span>
+                            <span class="block text-xs text-navy/60 mt-0.5">Av. Pacífico Mz. K2 - Lt. 49</span>
+                        </div>
+                    </div>
+                    <svg class="w-4 h-4 text-navy/40 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/>
+                    </svg>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/sonriesalud.pe"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="smooth-card w-full flex items-center justify-between gap-3 bg-white hover:bg-skylight/40 border border-slate-200/90 hover:border-skysoft p-3.5 rounded-2xl shadow-card">
+                    <div class="flex items-center gap-3">
+                        <span class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#FFF5EE] to-[#FFE1E9] text-[#C13584] flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                                <circle cx="12" cy="12" r="4"/>
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </span>
+                        <div class="text-left">
+                            <span class="block text-sm font-bold text-navy leading-tight">Síguenos en Instagram</span>
+                            <span class="block text-xs text-navy/60 mt-0.5">@sonriesalud.pe</span>
+                        </div>
+                    </div>
+                    <svg class="w-4 h-4 text-navy/40 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/>
+                    </svg>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@sonriesalud"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="smooth-card w-full flex items-center justify-between gap-3 bg-white hover:bg-skylight/40 border border-slate-200/90 hover:border-skysoft p-3.5 rounded-2xl shadow-card">
+                    <div class="flex items-center gap-3">
+                        <span class="w-10 h-10 rounded-xl bg-navy/5 text-navy flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                            </svg>
+                        </span>
+                        <div class="text-left">
+                            <span class="block text-sm font-bold text-navy leading-tight">Síguenos en TikTok</span>
+                            <span class="block text-xs text-navy/60 mt-0.5">@sonriesalud</span>
+                        </div>
+                    </div>
+                    <svg class="w-4 h-4 text-navy/40 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/>
+                    </svg>
+                </a>
+            </section>
+
+            <!-- 4. INTERACTIVE SERVICES / ESPECIALIDADES SECTION -->
+            <section class="pt-1" aria-label="Nuestras Especialidades">
+                <div class="flex items-end justify-between mb-3 px-0.5">
+                    <div>
+                        <h2 class="text-lg font-extrabold text-navy tracking-tight">Nuestras Especialidades</h2>
+                        <p class="text-xs text-navy/60 font-medium mt-0.5 flex items-center gap-1">
+                            <svg class="w-3.5 h-3.5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-5l-5 5v-5z"/>
+                            </svg>
+                            Toca un servicio para consultar por WhatsApp
+                        </p>
+                    </div>
+                    <span class="text-[11px] font-bold bg-skylight text-brand px-2.5 py-1 rounded-full">10</span>
+                </div>
+
+                <!-- 10 Specialties Grid (Interactive via JS for clean scalability) -->
+                <div id="services-grid" class="grid grid-cols-2 gap-2.5">
+                    <!-- Rendered dynamically by JavaScript -->
+                </div>
+            </section>
+
+            <!-- 5. HOURS & LOCATION CARD -->
+            <section aria-label="Horarios y ubicación" class="bg-gradient-to-br from-cream/90 via-white to-skylight/60 border border-skysoft/50 rounded-3xl p-5 shadow-card space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="9"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 2"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h2 class="text-base font-extrabold text-navy leading-tight">Horarios y Ubicación</h2>
+                        <p class="text-xs text-navy/65 font-medium">Te esperamos en Nuevo Chimbote</p>
+                    </div>
+                </div>
+
+                <!-- Address Block -->
+                <div class="bg-white/90 rounded-2xl p-3.5 border border-slate-100 space-y-1">
+                    <div class="flex items-start gap-2.5">
+                        <svg class="w-4 h-4 text-brand mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.2A7 7 0 0 1 19 9.8C19 14.8 12 21 12 21z"/>
+                            <circle cx="12" cy="9.8" r="2.2" fill="currentColor" stroke="none"/>
+                        </svg>
+                        <div>
+                            <p class="text-sm font-bold text-navy leading-snug">Av. Pacífico Mz. K2 - Lt. 49</p>
+                            <p class="text-xs text-navy/70 mt-0.5 leading-relaxed">
+                                A solo una cuadra y media de la Plaza Mayor de Nuevo Chimbote
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Schedule Block -->
+                <div class="bg-white/90 rounded-2xl p-3.5 border border-slate-100 space-y-2.5 text-sm">
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-0.5 pb-2 border-b border-slate-100">
+                        <span class="font-bold text-navy text-xs uppercase tracking-wider">Lunes a Sábado</span>
+                        <span class="font-semibold text-brand text-[13px]">9:00 AM – 12:00 PM | 2:00 PM – 9:00 PM</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="font-bold text-navy text-xs uppercase tracking-wider">Domingo</span>
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold bg-skylight text-navy px-2.5 py-1 rounded-full">
+                            <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+                            Previa cita
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Open Maps Button inside card -->
+                <a href="https://maps.app.goo.gl/9z81eqFFbFohmVX77"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="smooth-card w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-brand text-white font-bold text-sm py-3 px-4 rounded-xl shadow-sm">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 0 1 3 16.382V5.618a1 1 0 0 1 1.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0 0 21 18.382V7.618a1 1 0 0 0-1.447-.894L15 9m0 8V9m0 0L9 7"/>
+                    </svg>
+                    Abrir ubicación en Google Maps
+                </a>
+            </section>
+
+            <!-- 6. CLEAN FOOTER -->
+            <footer class="pt-3 pb-2 text-center space-y-4">
+                <!-- Social Icon Row -->
+                <div class="flex items-center justify-center gap-3">
+                    <a href="https://wa.me/51921950440?text=Hola%20Sonr%C3%ADe%20Salud%2C%20quisiera%20agendar%20una%20cita."
+                       target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+                       class="smooth-card w-10 h-10 rounded-full bg-skylight/80 hover:bg-brand text-navy hover:text-white flex items-center justify-center">
+                        <svg class="w-4.5 h-4.5 w-[18px] h-[18px]" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.15 1.59 5.96L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 7c0 5.45-4.44 9.84-9.9 9.84Z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/sonriesalud.pe"
+                       target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+                       class="smooth-card w-10 h-10 rounded-full bg-skylight/80 hover:bg-brand text-navy hover:text-white flex items-center justify-center">
+                        <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@sonriesalud"
+                       target="_blank" rel="noopener noreferrer" aria-label="TikTok"
+                       class="smooth-card w-10 h-10 rounded-full bg-skylight/80 hover:bg-brand text-navy hover:text-white flex items-center justify-center">
+                        <svg class="w-[18px] h-[18px]" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                        </svg>
+                    </a>
+                    <a href="https://maps.app.goo.gl/9z81eqFFbFohmVX77"
+                       target="_blank" rel="noopener noreferrer" aria-label="Google Maps"
+                       class="smooth-card w-10 h-10 rounded-full bg-skylight/80 hover:bg-brand text-navy hover:text-white flex items-center justify-center">
+                        <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.2A7 7 0 0 1 19 9.8C19 14.8 12 21 12 21z"/>
+                            <circle cx="12" cy="9.8" r="2.2" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Copyright -->
+                <p class="text-xs font-medium text-navy/55">
+                    © 2026 Sonríe Salud — Odontología Especializada
+                </p>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Floating WhatsApp Quick-Action Button (Bottom-Right) -->
+    <a href="https://wa.me/51921950440?text=Hola%20Sonr%C3%ADe%20Salud%2C%20quisiera%20agendar%20una%20cita."
+       target="_blank"
+       rel="noopener noreferrer"
+       id="floating-wa"
+       aria-label="Escribir por WhatsApp a Sonríe Salud"
+       class="pulse-wa fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#22C55E] hover:bg-[#16A34A] text-white shadow-wa flex items-center justify-center transition-transform duration-200 hover:scale-105 active:scale-95">
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.15 1.59 5.96L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 7c0 5.45-4.44 9.84-9.9 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+        </svg>
+    </a>
+
+    <!-- Dynamic Specialties Rendering Script -->
+    <script>
+        (function () {
+            const WHATSAPP_NUMBER = '51921950440';
+
+            const services = [
+                {
+                    name: 'Curaciones dentales',
+                    desc: 'Restauración estética',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-2.2 0-4 1.5-4.5 3.6C7 8.8 5.5 11.2 6.2 14.5c.6 2.9 1.8 6.5 3.3 6.5 1.1 0 1.6-2.2 2.5-2.2s1.4 2.2 2.5 2.2c1.5 0 2.7-3.6 3.3-6.5.7-3.3-.8-5.7-1.3-7.9C16 4.5 14.2 3 12 3z"/></svg>`
+                },
+                {
+                    name: 'Limpieza dental',
+                    desc: 'Profilaxis y prevención',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>`
+                },
+                {
+                    name: 'Blanqueamiento',
+                    desc: 'Sonrisa más luminosa',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/></svg>`
+                },
+                {
+                    name: 'Endodoncia',
+                    desc: 'Tratamiento de conducto',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`
+                },
+                {
+                    name: 'Ortodoncia (Brackets)',
+                    desc: 'Alineación dental',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M7 9v6m5-6v6m5-6v6"/></svg>`
+                },
+                {
+                    name: 'Extracciones',
+                    desc: 'Cirugía cuidadosa',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>`
+                },
+                {
+                    name: 'Odontopediatría',
+                    desc: 'Atención para niños',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>`
+                },
+                {
+                    name: 'Implantes',
+                    desc: 'Solución fija y segura',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6l-1 6h-4L9 3zm1 9h4m-3.5 3h3m-2.5 3h2m-1 3v-3"/></svg>`
+                },
+                {
+                    name: 'Rehabilitación Oral',
+                    desc: 'Función y estética',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`
+                },
+                {
+                    name: 'Prótesis',
+                    desc: 'Fijas y removibles',
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 10c0 4.418 3.582 8 8 8s8-3.582 8-8H4z"/></svg>`
+                }
+            ];
+
+            const grid = document.getElementById('services-grid');
+            if (!grid) return;
+
+            grid.innerHTML = services.map((service) => {
+                const message = encodeURIComponent(
+                    `Hola Sonríe Salud, quisiera información y agendar una cita sobre ${service.name}.`
+                );
+                const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+
+                return `
+                    <a href="${href}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="smooth-card group flex flex-col justify-between bg-white hover:bg-skylight/45 border border-slate-200/80 hover:border-skysoft rounded-2xl p-3.5 shadow-card text-left">
+                        <div class="flex items-start justify-between gap-2 mb-2.5">
+                            <span class="w-9 h-9 rounded-xl bg-skylight text-brand group-hover:bg-brand group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                                ${service.icon}
+                            </span>
+                            <svg class="w-3.5 h-3.5 text-navy/30 group-hover:text-brand transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-[13px] font-bold text-navy leading-snug group-hover:text-brand transition-colors">
+                                ${service.name}
+                            </h3>
+                            <p class="text-[11px] text-navy/55 font-medium mt-0.5 leading-tight">
+                                ${service.desc}
+                            </p>
+                        </div>
+                    </a>
+                `;
+            }).join('');
+        })();
+    </script>
+</body>
+</html>
